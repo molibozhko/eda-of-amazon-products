@@ -1,19 +1,19 @@
-# README
+# Data Source
 
-# **Data Source**
+### Dataset Name: Amazon Sales Dataset EDA
+---
+### Source:
+---
+[https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook](https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook)
 
-**Dataset Name:** Amazon Sales Dataset EDA
-
-**Source:** [https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook](https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook)
-
-**Dataset Description**
-
+### Dataset Description
+---
 This dataset is having the data of 1K+ Amazon Product’s Ratings and Reviews as per their details listed on the official website of Amazon.
 
 It provides an opportunity to explore product ratings and reviews counts, pricing and discount patterns, category distribution, and customer feedback.
 
-**Data Structure**
-
+### Data Structure
+---
 The dataset contains following columns:
 
 - **product_id** - Product ID[¶](https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook#product_id---Product-ID)
@@ -35,8 +35,8 @@ The dataset contains following columns:
 
 The dataset contains 1465 rows and 16 columns.
 
-**Data Access**
-
+### Data Access
+---
 Download the original dataset from the source link provided above.
 
 The dataset is not included in this repository.
