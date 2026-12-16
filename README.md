@@ -1,15 +1,13 @@
-# README
-
 # Exploratory Data Analysis of Amazon Products
 
-**Project Overview**
-
+### Project Overview
+---
 This project focuses on Exploratory Data Analysis (EDA) of *Amazon Product’s Ratings and Reviews*.
 
 The objective of this project is to perform an EDA of the Amazon product ratings and reviews dataset to gain insights into product pricing, discounts, customer ratings, and review activity across different product categories.
 
-**Dataset**
-
+### Dataset
+---
 Dataset is having the data of 1K+ Amazon Product’s Ratings and Reviews as per their details listed on the official website of Amazon.
 
 The dataset contains following columns:
@@ -33,10 +31,12 @@ The dataset contains following columns:
 
 The dataset contains 1465 rows and 16 columns.
 
-**Data Source:** [https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook](https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook)
+### Data Source: 
+---
+[https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook](https://www.kaggle.com/code/mehakiftikhar/amazon-sales-dataset-eda/notebook)
 
-**Tools & Technologies**
-
+### Tools & Technologies
+---
 - Python
 - Pandas
 - NumPy
@@ -44,8 +44,8 @@ The dataset contains 1465 rows and 16 columns.
 - Seaborn
 - Jupyter Notebook
 
-**Project Steps:**
-
+### Project Steps:
+---
 **1). Introduction**
 
 - Defining project goals.
@@ -77,16 +77,16 @@ The dataset contains 1465 rows and 16 columns.
 - Analyzed the total number of rating count across product categories to identify the most reviewed categories.
 - Analyzed products with ratings below 4 to identify the categories with the highest number of low-rated products.
 
-**Dashboard**
-
+### Dashboard
+---
 The dashboard represent the key findings of this EDA project.
 
-**Conclusion**
-
+### Conclusion
+---
 The analysis provided an overview of Amazon products across different categories, highlighting patterns in product ratings, pricing, and discounts. It also revealed differences in the number of customer ratings across categories and helped identify product categories with comparatively lower-rated products. Overall, the findings provide insights into product distribution, pricing patterns, and customer feedback.
 
-**Project Files**
-
+### Project Files
+---
 - `notebooks`
     - `EDA_Amazon.ipynb` - complete EDA process, including Python code, analysis, and visualizations.
 - `dashboard`
@@ -94,5 +94,5 @@ The analysis provided an overview of Amazon products across different categories
     - `EDA_Amazon.png` - screenshot of the dashboard.
 - `data`
     - `README.md` - dataset source, link, and description.
-- `README.md` - project overview, objectives, findings, and structure.
+- `README.md` - project overview and repository structure.
 - `requirements.txt` - list of Python libraries which have been used.
