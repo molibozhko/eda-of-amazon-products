@@ -87,12 +87,12 @@ The analysis provided an overview of Amazon products across different categories
 
 **Project Files**
 
-- `python-eda-project\notebooks`
+- `notebooks`
     - `EDA_Amazon.ipynb` - complete EDA process, including Python code, analysis, and visualizations.
-- `python-eda-project\dashboard`
+- `dashboard`
     - `EDA_Amazon.pbix` - dashboard with EDA findings.
     - `EDA_Amazon.png` - screenshot of the dashboard.
-- `python-eda-project\data`
+- `data`
     - `README.md` - dataset source, link, and description.
 - `README.md` - project overview, objectives, findings, and structure.
 - `requirements.txt` - list of Python libraries which have been used.
